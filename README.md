@@ -109,6 +109,14 @@ AWS de propósito: a página não pode cair junto com o sistema que ela descreve
   aberto. Na manutenção, `inicio`/`fim` são o período previsto. Os `id` de `componentes` são
   contrato: não renomear em `componentes.json`.
 
+- **O que é do Painel e o que é à mão:** os itens `INC-*` e `MAN-*` são do Painel (ele guarda cada um no banco e
+  regrava o arquivo a cada mudança, com commits `status: <id> ... (painel)` do autor `grc-painel`). Com o Painel fora,
+  dá para editá-los à mão aqui; quando ele voltar, acusa o conflito e o Ad escolhe qual versão fica ("trazer a do
+  GitHub" ou "manter a do painel"). Item novo criado à mão usa outro prefixo (ex.: `MANUAL-1`): o Painel nunca
+  mexe nele, e preserva a posição e os campos dele. Se o arquivo ficar com JSON inválido, o Painel para de publicar
+  (não sobrescreve) até alguém corrigir. **O repositório é público:** tudo o que for commitado aqui fica no
+  histórico, mesmo depois de retirado da página.
+
 Testes do agregador: `python3 -m unittest discover -s tests -p 'test_*.py'`.
 
 ## Como rodar a suite
