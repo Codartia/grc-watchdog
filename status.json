@@ -1,0 +1,144 @@
+{
+ "versao": 1,
+ "gerado_em": "2026-12-19T17:40:49Z",
+ "ultima_amostra": "2026-12-19T17:40:49Z",
+ "intervalo_min": 5,
+ "dias_guardados": 90,
+ "componentes": [
+  {
+   "id": "sistema-web",
+   "nome": "Sistema web",
+   "descricao": "O Graces no navegador, usado pelo salão.",
+   "grupo": "Aplicações",
+   "estado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "tempo_ms": 274,
+   "dias": [
+    {
+     "dia": "2026-12-18",
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    {
+     "dia": "2026-12-19",
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   ]
+  },
+  {
+   "id": "app-agendamento",
+   "nome": "App de agendamento",
+   "descricao": "A agenda online em que o cliente do salão marca horário.",
+   "grupo": "Aplicações",
+   "estado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "tempo_ms": 283,
+   "dias": [
+    {
+     "dia": "2026-12-18",
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    {
+     "dia": "2026-12-19",
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   ]
+  },
+  {
+   "id": "app-profissional",
+   "nome": "App do profissional",
+   "descricao": "O app em que o profissional vê a agenda e as comissões.",
+   "grupo": "Aplicações",
+   "estado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "tempo_ms": 126,
+   "dias": [
+    {
+     "dia": "2026-12-18",
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    {
+     "dia": "2026-12-19",
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   ]
+  },
+  {
+   "id": "api-publica",
+   "nome": "API Pública",
+   "descricao": "A API para sistemas parceiros integrarem com o Graces.",
+   "grupo": "Integrações",
+   "estado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "tempo_ms": 278,
+   "dias": [
+    {
+     "dia": "2026-12-18",
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    {
+     "dia": "2026-12-19",
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   ]
+  },
+  {
+   "id": "portal-desenvolvedor",
+   "nome": "Portal do desenvolvedor",
+   "descricao": "A documentação da API Pública.",
+   "grupo": "Integrações",
+   "estado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "tempo_ms": 273,
+   "dias": [
+    {
+     "dia": "2026-12-18",
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    {
+     "dia": "2026-12-19",
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   ]
+  }
+ ]
+}

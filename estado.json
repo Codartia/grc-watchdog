@@ -1,0 +1,136 @@
+{
+ "versao": 1,
+ "ultima_amostra": "2026-12-19T17:40:49Z",
+ "componentes": {
+  "sistema-web": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-19T17:40:49Z",
+    "dia": "2026-12-19",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "app-agendamento": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-19T17:40:49Z",
+    "dia": "2026-12-19",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "app-profissional": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-19T17:40:49Z",
+    "dia": "2026-12-19",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "api-publica": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-19T17:40:49Z",
+    "dia": "2026-12-19",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "portal-desenvolvedor": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-19T17:40:49Z",
+    "dia": "2026-12-19",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 180,
+     "ok": 180,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  }
+ }
+}
