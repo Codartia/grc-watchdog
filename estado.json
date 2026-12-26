@@ -1,0 +1,381 @@
+{
+ "versao": 1,
+ "ultima_amostra": "2026-12-26T14:55:47Z",
+ "componentes": {
+  "sistema-web": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-26T14:55:47Z",
+    "dia": "2026-12-26",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 294,
+     "ok": 294,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-20": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-21": {
+     "amostras": 291,
+     "ok": 291,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-22": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-23": {
+     "amostras": 293,
+     "ok": 293,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-24": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-25": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-26": {
+     "amostras": 146,
+     "ok": 146,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "app-agendamento": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-26T14:55:47Z",
+    "dia": "2026-12-26",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 294,
+     "ok": 294,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-20": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-21": {
+     "amostras": 291,
+     "ok": 291,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-22": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-23": {
+     "amostras": 293,
+     "ok": 293,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-24": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-25": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-26": {
+     "amostras": 146,
+     "ok": 146,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "app-profissional": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-26T14:55:47Z",
+    "dia": "2026-12-26",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 294,
+     "ok": 294,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-20": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-21": {
+     "amostras": 291,
+     "ok": 291,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-22": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-23": {
+     "amostras": 293,
+     "ok": 293,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-24": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-25": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-26": {
+     "amostras": 146,
+     "ok": 146,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "api-publica": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-26T14:55:47Z",
+    "dia": "2026-12-26",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 294,
+     "ok": 294,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-20": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-21": {
+     "amostras": 291,
+     "ok": 291,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-22": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-23": {
+     "amostras": 293,
+     "ok": 293,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-24": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-25": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-26": {
+     "amostras": 146,
+     "ok": 146,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  },
+  "portal-desenvolvedor": {
+   "confirmado": "ok",
+   "desde": "2026-12-18T22:10:48Z",
+   "anterior": {
+    "estado": "ok",
+    "em": "2026-12-26T14:55:47Z",
+    "dia": "2026-12-26",
+    "pendente": false
+   },
+   "dias": {
+    "2026-12-18": {
+     "amostras": 60,
+     "ok": 60,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-19": {
+     "amostras": 294,
+     "ok": 294,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-20": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-21": {
+     "amostras": 291,
+     "ok": 291,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-22": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-23": {
+     "amostras": 293,
+     "ok": 293,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-24": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-25": {
+     "amostras": 292,
+     "ok": 292,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    },
+    "2026-12-26": {
+     "amostras": 146,
+     "ok": 146,
+     "lento": 0,
+     "instavel": 0,
+     "fora": 0
+    }
+   }
+  }
+ }
+}
